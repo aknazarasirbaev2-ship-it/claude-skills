@@ -111,8 +111,8 @@
    "speed": 0.9
   }
  ],
- "plan": "plan_reel6.json",
  "audio_file": "luxury.mp3",
  "audio_offset": 8.9034,
- "audio_af": "volume=-1dB,alimiter=limit=0.89:level=false"
+ "audio_af": "volume=-1dB,alimiter=limit=0.89:level=false",
+ "fx_plan": "fx_reel6.json"
 }

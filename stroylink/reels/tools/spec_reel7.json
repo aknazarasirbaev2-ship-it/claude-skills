@@ -93,8 +93,8 @@
    "speed": 1.0
   }
  ],
- "plan": "plan_reel7.json",
  "audio_file": "sunset.mp3",
  "audio_offset": 19.654,
- "audio_af": "volume=-2.5dB,alimiter=limit=0.89:level=false"
+ "audio_af": "volume=-2.5dB,alimiter=limit=0.89:level=false",
+ "fx_plan": "fx_reel7.json"
 }

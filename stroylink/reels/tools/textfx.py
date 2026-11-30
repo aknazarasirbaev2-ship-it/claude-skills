@@ -21,10 +21,13 @@ FONT_DIR = os.path.join(HERE, "fonts")
 SAFE_TOP, SAFE_BOTTOM, SIDE = 220, 420, 80
 
 STYLES = {
-    "hook":   dict(size=108, color=(255, 255, 255), box=(0, 0, 0, 170), pad=(48, 34), radius=36, font="Montserrat-Italic-900.ttf"),
-    "step":   dict(size=92,  color=(255, 255, 255), box=(0, 0, 0, 160), pad=(40, 26), radius=30, font="Montserrat-900.ttf"),
-    "accent": dict(size=100, color=(20, 20, 20), box=(255, 205, 0, 250), pad=(46, 28), radius=34, font="Montserrat-900.ttf"),
-    "plain":  dict(size=66,  color=(255, 255, 255), box=None, pad=(16, 12), radius=0, font="Montserrat-900.ttf"),
+    # clean editorial look: white text, soft shadow, no dark box
+    "hook":   dict(size=78, color=(255, 255, 255), box=None, pad=(10, 8), radius=0, font="Montserrat-Italic-900.ttf"),
+    "step":   dict(size=60, color=(255, 255, 255), box=None, pad=(10, 8), radius=0, font="Montserrat-900.ttf"),
+    "plain":  dict(size=46, color=(255, 255, 255), box=None, pad=(10, 8), radius=0, font="Montserrat-900.ttf"),
+    # small yellow pill for labels like "РЕАЛЬНОСТЬ"
+    "accent": dict(size=50, color=(20, 20, 20), box=(255, 205, 0, 250), pad=(28, 14), radius=22, font="Montserrat-900.ttf"),
+    "pill":   dict(size=50, color=(20, 20, 20), box=(255, 255, 255, 240), pad=(28, 14), radius=22, font="Montserrat-900.ttf"),
 }
 ACCENT = (255, 205, 0, 250)
 
@@ -67,14 +70,14 @@ def balanced(words, f, limit, max_lines):
     return None
 
 
-def layout(text, st, max_w=W - 2 * SIDE, max_lines=4):
+def layout(text, st, max_w=W - 2 * SIDE - 60, max_lines=3):
     """Greedy wrap, shrinking the size until it fits. Returns dict with words placed in box coords."""
     size = st["size"]
     padx, pady = st["pad"]
     while True:
         f = font(st["font"], size)
         space = f.getlength(" ")
-        words_ = text.split()
+        words_ = [w for w in text.split(" ") if w]
         lines = balanced(words_, f, max_w - 2 * padx, max_lines)
         if lines is None:
             lines = [[w] for w in words_]
@@ -133,8 +136,9 @@ def glyph(text, f, color, alpha=1.0, blur=0.0, glow=False):
     base = m + int(f.size * 1.05)
     if glow:
         g = Image.new("RGBA", tile.size, (0, 0, 0, 0))
-        ImageDraw.Draw(g).text((m, base + 4), text, font=f, fill=(0, 0, 0, 210), anchor="ls", stroke_width=6, stroke_fill=(0, 0, 0, 210))
-        tile.alpha_composite(g.filter(ImageFilter.GaussianBlur(9)))
+        sw = max(3, f.size // 14)
+        ImageDraw.Draw(g).text((m, base + 3), text, font=f, fill=(0, 0, 0, 175), anchor="ls", stroke_width=sw, stroke_fill=(0, 0, 0, 175))
+        tile.alpha_composite(g.filter(ImageFilter.GaussianBlur(max(6, f.size // 9))))
         d = ImageDraw.Draw(tile)
     d.text((m, base), text, font=f, fill=tuple(color) + (255,), anchor="ls")
     if blur > 0.3:
@@ -259,9 +263,9 @@ def render(spec, t):
         x0 = prev["x"] + (w["x"] - prev["x"]) * p
         wd = prev["w"] + (w["w"] - prev["w"]) * p
         yb = prev["base"] + (w["base"] - prev["base"]) * p
-        pad = 14
+        pad = 10
         draw_box(canvas, int(X + x0 - pad), int(Y + yb - lay["asc"] - pad), int(X + x0 + wd + pad),
-                 int(Y + yb + lay["size"] * 0.16 + pad), 18, ACCENT[:3] + (int(250 * a),), shadow=False)
+                 int(Y + yb + lay["size"] * 0.16 + pad), 14, ACCENT[:3] + (int(250 * a),), shadow=False)
         for j, ww in enumerate(lay["words"]):
             col = (20, 20, 20) if j == i else color
             tile, m, base = glyph(ww["text"], f, col, a, glow=glow)
