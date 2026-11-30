@@ -1,0 +1,100 @@
+{
+ "bpm": 122.699,
+ "clips": [
+  {
+   "file": "40664812.mp4",
+   "start": 3.0,
+   "dur": 1.956,
+   "speed": 1.2
+  },
+  {
+   "file": "12568633.mp4",
+   "start": 2.5,
+   "dur": 1.956,
+   "speed": 1.0
+  },
+  {
+   "file": "40664796.mp4",
+   "start": 2,
+   "dur": 1.956,
+   "speed": 1.2
+  },
+  {
+   "file": "6474144.mp4",
+   "start": 4,
+   "dur": 1.956,
+   "speed": 1.0
+  },
+  {
+   "file": "40664821.mp4",
+   "start": 1.5,
+   "dur": 1.956,
+   "speed": 1.2
+  },
+  {
+   "file": "6473956.mp4",
+   "start": 3,
+   "dur": 1.956,
+   "speed": 1.0
+  },
+  {
+   "file": "40664902.mp4",
+   "start": 1,
+   "dur": 0.489,
+   "speed": 1.4,
+   "flash_in": true
+  },
+  {
+   "file": "40664812.mp4",
+   "start": 6,
+   "dur": 0.489,
+   "speed": 1.4
+  },
+  {
+   "file": "40664821.mp4",
+   "start": 5,
+   "dur": 0.489,
+   "speed": 1.4
+  },
+  {
+   "file": "40664796.mp4",
+   "start": 7,
+   "dur": 0.489,
+   "speed": 1.4
+  },
+  {
+   "file": "40664902.mp4",
+   "start": 9,
+   "dur": 0.489,
+   "speed": 1.4
+  },
+  {
+   "file": "40664812.mp4",
+   "start": 10,
+   "dur": 0.489,
+   "speed": 1.4
+  },
+  {
+   "file": "40664821.mp4",
+   "start": 12,
+   "dur": 0.489,
+   "speed": 1.4
+  },
+  {
+   "file": "40664796.mp4",
+   "start": 11,
+   "dur": 0.489,
+   "speed": 1.4
+  },
+  {
+   "file": "40664902.mp4",
+   "start": 15,
+   "dur": 2.934,
+   "speed": 1.0
+  }
+ ],
+ "plan": "plan_reel7.json",
+ "audio_file": "sunset.mp3",
+ "audio_offset": 19.654,
+ "audio_af": "volume=-2.5dB,alimiter=limit=0.89:level=false"
+}

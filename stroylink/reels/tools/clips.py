@@ -182,7 +182,8 @@ def main():
     mixed = os.path.join(tmp, "mixed.mkv")
     vlen = total_beats * spb
     run(["ffmpeg", "-v", "error", "-y", "-i", video, "-i", beat, "-map", "0:v", "-map", "1:a",
-         "-af", "anull" if spec.get("silent") else "loudnorm=I=-14:TP=-1.5:LRA=11", "-t", f"{vlen:.3f}", "-c:v", "copy", "-c:a", "pcm_s16le", mixed])
+         "-af", "anull" if spec.get("silent") else (spec.get("audio_af", "loudnorm=I=-14:TP=-1.5:LRA=11")
+                                                    + f",afade=t=in:d=0.03,afade=t=out:st={max(0, vlen - 0.7):.3f}:d=0.7"), "-t", f"{vlen:.3f}", "-c:v", "copy", "-c:a", "pcm_s16le", mixed])
     if spec.get("plan") or spec.get("end_card"):
         cmd = [sys.executable, os.path.join(HERE, "overlay.py"), mixed,
                os.path.join(base, spec["plan"]) if spec.get("plan") else os.path.join(tmp, "empty.json"), out]
