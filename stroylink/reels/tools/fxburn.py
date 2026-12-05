@@ -64,9 +64,16 @@ def main():
     nframes = int(round(dur * FPS))
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-i", src,
                            "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                           "-filter_complex", "[0:v][1:v]overlay=0:0:format=auto,format=yuv420p[v]",
-                           "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-crf", "17", "-preset", "medium",
-                           "-profile:v", "high", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+                           # light sharpening survives Instagram's re-encode better; text is drawn on top (stays crisp)
+                           "-filter_complex", "[0:v]unsharp=5:5:0.35:5:5:0[b];[b][1:v]overlay=0:0:format=auto,format=yuv420p[v]",
+                           "-map", "[v]", "-map", "0:a?",
+                           # Instagram-friendly master: H.264 High 4.2, 1080x1920@30, high bitrate, BT.709 tags,
+                           # closed GOP every 1 s, so Instagram's own compression starts from a clean, sharp file
+                           "-c:v", "libx264", "-preset", "slow", "-tune", "film", "-profile:v", "high", "-level:v", "4.2",
+                           "-b:v", "16M", "-maxrate", "20M", "-bufsize", "32M", "-g", "30", "-keyint_min", "30",
+                           "-sc_threshold", "0", "-bf", "2", "-pix_fmt", "yuv420p",
+                           "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-color_range", "tv",
+                           "-r", str(FPS), "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-ac", "2",
                            "-movflags", "+faststart", "-t", f"{dur:.3f}", out], stdin=subprocess.PIPE)
     blank = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     for fr in range(nframes):
