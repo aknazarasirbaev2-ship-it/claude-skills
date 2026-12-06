@@ -1,0 +1,33 @@
+{
+ "overlays": [
+  {
+   "start": 0.0,
+   "end": 0.883218,
+   "text": "ОТ ЧЕРТЕЖА ДО КЛЮЧЕЙ",
+   "style": "hook",
+   "position": "center",
+   "effect": "slam"
+  },
+  {
+   "start": 0.973218,
+   "end": 2.7396540000000003,
+   "text": "ЧЕРТЁЖ",
+   "style": "accent",
+   "position": "top",
+   "effect": "wipe"
+  },
+  {
+   "start": 2.819654,
+   "end": 4.5860899999999996,
+   "text": "ПРОЕКТ",
+   "style": "accent",
+   "position": "top",
+   "effect": "wipe"
+  }
+ ],
+ "end_card": {
+  "text": "НАПИШИ «ПРОЕКТ»",
+  "subtext": "ПОДБЕРЁМ МАСТЕРОВ ПОД ВАШ ДИЗАЙН",
+  "seconds": 3.693
+ }
+}
