@@ -11,7 +11,7 @@
  *
  * Throttle: 1 call/sec on insights to stay well under Meta's ~200/hr limit.
  */
-import { getSupabaseAdmin } from "../src/lib/supabase.ts";
+import { getSupabaseAdmin } from "../lib/supabase.ts";
 import {
   fetchInstagramAccount,
   fetchMediaList,
@@ -19,13 +19,13 @@ import {
   fetchAccountDailyRange,
   fetchAccountTotalFollowers,
   type IgMediaListItem,
-} from "../src/lib/instagram-analytics.ts";
+} from "../lib/instagram-analytics.ts";
 import {
   findAnalyticsPageByMediaId,
   findScriptByInstagramUrl,
   stampScriptWithMediaId,
   upsertAnalyticsPage,
-} from "../src/lib/notion-analytics.ts";
+} from "../lib/notion-analytics.ts";
 
 const NINETY_DAYS_MS = 90 * 24 * 60 * 60 * 1000;
 const THROTTLE_MS = 1000;

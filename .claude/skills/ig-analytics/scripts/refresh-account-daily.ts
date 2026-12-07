@@ -2,11 +2,11 @@
  * Re-fetch and upsert ig_account_daily for the last 90 days. Use after
  * patching fetchAccountDailyRange (e.g., to fix a 30-day series window bug).
  */
-import { getSupabaseAdmin } from "../src/lib/supabase.ts";
+import { getSupabaseAdmin } from "../lib/supabase.ts";
 import {
   fetchInstagramAccount,
   fetchAccountDailyRange,
-} from "../src/lib/instagram-analytics.ts";
+} from "../lib/instagram-analytics.ts";
 
 async function main() {
   const supabase = getSupabaseAdmin()!;

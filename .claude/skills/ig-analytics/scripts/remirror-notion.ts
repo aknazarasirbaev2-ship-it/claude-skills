@@ -6,13 +6,13 @@
  *
  * Idempotent: matches on existing IG Media ID, updates or creates.
  */
-import { getSupabaseAdmin } from "../src/lib/supabase.ts";
+import { getSupabaseAdmin } from "../lib/supabase.ts";
 import {
   findAnalyticsPageByMediaId,
   findScriptByInstagramUrl,
   stampScriptWithMediaId,
   upsertAnalyticsPage,
-} from "../src/lib/notion-analytics.ts";
+} from "../lib/notion-analytics.ts";
 
 interface MediaWithLatest {
   id: string;

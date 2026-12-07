@@ -9,7 +9,7 @@ import {
   fetchPerMediaMetrics,
   fetchAccountDailyRange,
   fetchAccountTotalFollowers,
-} from "../src/lib/instagram-analytics.ts";
+} from "../lib/instagram-analytics.ts";
 
 async function main() {
   const account = await fetchInstagramAccount();
