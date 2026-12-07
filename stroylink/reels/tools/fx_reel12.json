@@ -1,0 +1,65 @@
+{
+ "overlays": [
+  {
+   "start": 0.0,
+   "end": 0.883,
+   "text": "ЧТО ВХОДИТ В СМЕТУ?",
+   "style": "hook",
+   "position": "center",
+   "effect": "slam"
+  },
+  {
+   "start": 0.923,
+   "end": 17.511,
+   "text": "ЧТО ДОЛЖНО БЫТЬ В СМЕТЕ",
+   "style": "plain",
+   "position": "top",
+   "effect": "apple"
+  },
+  {
+   "start": 0.9630000000000001,
+   "end": 2.278,
+   "text": "1 · МАТЕРИАЛЫ",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 2.348,
+   "end": 3.6630000000000003,
+   "text": "2 · РАБОТА МАСТЕРОВ",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 4.656,
+   "end": 5.971,
+   "text": "3 · ДЕМОНТАЖ И ВЫВОЗ",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 6.964,
+   "end": 8.279,
+   "text": "4 · ЭЛЕКТРИКА И САНТЕХНИКА",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 9.271999999999998,
+   "end": 10.587000000000002,
+   "text": "5 · ЗАПАС НА НЕПРЕДВИДЕННОЕ",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  }
+ ],
+ "end_card": {
+  "text": "НАПИШИ «СМЕТА»",
+  "subtext": "ПРИШЛЁМ ЧЕК-ЛИСТ ПРОВЕРКИ СМЕТЫ",
+  "seconds": 2.77
+ }
+}
