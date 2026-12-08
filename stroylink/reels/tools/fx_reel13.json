@@ -1,0 +1,9 @@
+{
+ "overlays": [
+  {"start": 0.3, "end": 12.5, "text": "3 КРАСНЫХ ФЛАГА МАСТЕРА", "style": "plain", "position": "top", "effect": "apple"},
+  {"start": 1.24, "end": 4.15, "text": "ФЛАГ 1 · ПРЕДОПЛАТА 100%", "style": "flag", "position": "center", "effect": "stamp"},
+  {"start": 5.43, "end": 7.75, "text": "ФЛАГ 2 · НЕТ ДОГОВОРА И СМЕТЫ", "style": "flag", "position": "center", "effect": "stamp"},
+  {"start": 9.03, "end": 11.35, "text": "ФЛАГ 3 · НЕТ ФОТО ПРОШЛЫХ РАБОТ", "style": "flag", "position": "center", "effect": "stamp"}
+ ],
+ "end_card": {"text": "НАПИШИ «ПОДБОР»", "subtext": "ПОДБЕРЁМ ПРОВЕРЕННОГО МАСТЕРА В АЛМАТЫ", "seconds": 2.3}
+}

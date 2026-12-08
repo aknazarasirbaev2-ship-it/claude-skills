@@ -27,6 +27,8 @@ STYLES = {
     "plain":  dict(size=46, color=(255, 255, 255), box=None, pad=(10, 8), radius=0, font="Montserrat-900.ttf"),
     # small yellow pill for labels like "РЕАЛЬНОСТЬ"
     "accent": dict(size=50, color=(20, 20, 20), box=(255, 205, 0, 250), pad=(28, 14), radius=22, font="Montserrat-900.ttf"),
+    # red "warning" pill for red-flag stamps
+    "flag":   dict(size=52, color=(255, 255, 255), box=(226, 32, 40, 252), pad=(30, 16), radius=20, font="Montserrat-900.ttf"),
     "pill":   dict(size=50, color=(20, 20, 20), box=(255, 255, 255, 240), pad=(28, 14), radius=22, font="Montserrat-900.ttf"),
 }
 ACCENT = (255, 205, 0, 250)
@@ -230,6 +232,16 @@ def render(spec, t):
                 y = Y + w["base"] + (1 - e) * 34
                 canvas.alpha_composite(tile, (int(x - m), int(y - base)))
             k += 1  # small gap between words
+
+    elif eff == "stamp":
+        # hard "stamp" hit: big -> normal with overshoot shake, tilted a few degrees
+        p = clamp(t / 0.16)
+        sc = 2.1 - 1.1 * out_cubic(p)
+        shake = math.sin(t * 60) * 7 * max(0.0, 1 - t / 0.28) if t > 0.16 else 0.0
+        a = clamp(t / 0.06)
+        L = full_layer(a, a)
+        L = L.rotate(spec.get("tilt", 3.5) + shake * 0.15, resample=Image.BICUBIC, expand=True)
+        paste_scaled(canvas, L, X + bw / 2 + shake, Y + bh / 2 + (shake * 0.6), sc)
 
     elif eff == "wipe":
         p1 = in_out_cubic(t / 0.28)

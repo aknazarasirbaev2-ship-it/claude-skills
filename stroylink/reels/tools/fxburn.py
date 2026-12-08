@@ -18,7 +18,7 @@ def anim_end(spec):
     eff = spec["effect"]
     n_ch = sum(len(w["text"]) + 1 for w in lay["words"])
     return {"pop": 0.5, "slam": len(lay["words"]) * 0.09 + 0.32, "apple": 0.06 + n_ch * 0.028 + 0.42,
-            "wipe": 0.62, "rise": lay["lines"] * 0.09 + 0.55, "karaoke": 1e9}[eff]
+            "wipe": 0.62, "stamp": 0.6, "rise": lay["lines"] * 0.09 + 0.55, "karaoke": 1e9}[eff]
 
 
 def end_card_frame(ec, t):
