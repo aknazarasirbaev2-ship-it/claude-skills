@@ -1,0 +1,9 @@
+{
+ "images": ["ph/30615188.jpg", "ph/40454341.jpg", "ph/29303037.jpg", "ph/22447800.jpg", "ph/41389839.jpg", "ph/40059230.jpg"],
+ "audio": "calm.mp3",
+ "audio_start": 0.0,
+ "step": 3.0,
+ "xfade": 1.2,
+ "last": 5.5,
+ "end_card": {"text": "НАПИШИ «ПОДБОР»", "subtext": "ПОДБЕРЁМ ПРОВЕРЕННОГО МАСТЕРА В АЛМАТЫ", "seconds": 3.2}
+}
