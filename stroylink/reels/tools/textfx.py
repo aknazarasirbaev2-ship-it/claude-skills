@@ -29,6 +29,8 @@ STYLES = {
     "accent": dict(size=50, color=(20, 20, 20), box=(255, 205, 0, 250), pad=(28, 14), radius=22, font="Montserrat-900.ttf"),
     # red "warning" pill for red-flag stamps
     "flag":   dict(size=52, color=(255, 255, 255), box=(226, 32, 40, 252), pad=(30, 16), radius=20, font="Montserrat-900.ttf"),
+    # green "checked" pill for checklist stamps
+    "ok":     dict(size=52, color=(255, 255, 255), box=(22, 163, 90, 252), pad=(30, 16), radius=20, font="Montserrat-900.ttf"),
     "pill":   dict(size=50, color=(20, 20, 20), box=(255, 255, 255, 240), pad=(28, 14), radius=22, font="Montserrat-900.ttf"),
 }
 ACCENT = (255, 205, 0, 250)
