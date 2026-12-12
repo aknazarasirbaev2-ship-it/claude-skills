@@ -1,0 +1,130 @@
+{
+ "bpm": 109.991,
+ "clips": [
+  {
+   "file": "32477168.mp4",
+   "start": 0.5,
+   "dur": 1.091,
+   "speed": 1.2
+  },
+  {
+   "file": "8482308.mp4",
+   "start": 4,
+   "dur": 1.6365,
+   "speed": 1.0
+  },
+  {
+   "file": "8471046.mp4",
+   "start": 5,
+   "dur": 1.6365,
+   "speed": 1.0
+  },
+  {
+   "file": "5853208.mp4",
+   "start": 3,
+   "dur": 1.6365,
+   "speed": 1.2
+  },
+  {
+   "file": "5853208.mp4",
+   "start": 14,
+   "dur": 1.6365,
+   "speed": 1.2
+  },
+  {
+   "file": "4155072.mp4",
+   "start": 1,
+   "dur": 1.6365,
+   "speed": 1.0
+  },
+  {
+   "file": "13556489.mp4",
+   "start": 5,
+   "dur": 1.6365,
+   "speed": 1.0
+  },
+  {
+   "file": "8293129.mp4",
+   "start": 2,
+   "dur": 1.6365,
+   "speed": 1.0
+  },
+  {
+   "file": "8293129.mp4",
+   "start": 8,
+   "dur": 1.6365,
+   "speed": 1.0
+  },
+  {
+   "file": "7033604.mp4",
+   "start": 2,
+   "dur": 1.6365,
+   "speed": 1.0
+  },
+  {
+   "file": "7033604.mp4",
+   "start": 7,
+   "dur": 1.6365,
+   "speed": 1.0
+  },
+  {
+   "file": "29532430.mp4",
+   "start": 0.3,
+   "dur": 0.5455,
+   "speed": 1.4,
+   "flash_in": true
+  },
+  {
+   "file": "34292915.mp4",
+   "start": 0.3,
+   "dur": 0.5455,
+   "speed": 1.4
+  },
+  {
+   "file": "37252343.mp4",
+   "start": 0.3,
+   "dur": 0.5455,
+   "speed": 1.4
+  },
+  {
+   "file": "34237027.mp4",
+   "start": 0.5,
+   "dur": 0.5455,
+   "speed": 1.4
+  },
+  {
+   "file": "32477168.mp4",
+   "start": 3.0,
+   "dur": 0.5455,
+   "speed": 1.4
+  },
+  {
+   "file": "29532430.mp4",
+   "start": 2.3,
+   "dur": 0.5455,
+   "speed": 1.4
+  },
+  {
+   "file": "34292915.mp4",
+   "start": 3.0,
+   "dur": 0.5455,
+   "speed": 1.4
+  },
+  {
+   "file": "37252343.mp4",
+   "start": 4.0,
+   "dur": 0.5455,
+   "speed": 1.4
+  },
+  {
+   "file": "34236993.mp4",
+   "start": 3.5,
+   "dur": 3.273,
+   "speed": 0.9
+  }
+ ],
+ "fx_plan": "fx_reel9.json",
+ "audio_file": "track.mp3",
+ "audio_offset": 2.242,
+ "audio_af": "volume=-4dB,alimiter=limit=0.85:level=false"
+}

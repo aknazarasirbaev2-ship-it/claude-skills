@@ -1,0 +1,9 @@
+{
+ "overlays": [
+  {"start": 0.3, "end": 12.4, "text": "ПРИЁМКА КВАРТИРЫ: 3 ПРОВЕРКИ", "style": "plain", "position": "top", "effect": "apple"},
+  {"start": 0.963, "end": 3.2, "text": "1 · РОЗЕТКИ И ЩИТОК", "style": "ok", "position": "center", "effect": "stamp", "tilt": -3.5},
+  {"start": 4.656, "end": 6.9, "text": "2 · УГЛЫ И УРОВЕНЬ СТЕН", "style": "ok", "position": "center", "effect": "stamp", "tilt": -3.5},
+  {"start": 8.35, "end": 10.6, "text": "3 · ОКНА И ВОДА", "style": "ok", "position": "center", "effect": "stamp", "tilt": -3.5}
+ ],
+ "end_card": {"text": "НАПИШИ «ПОДБОР»", "subtext": "ПОДБЕРЁМ ПРОВЕРЕННОГО МАСТЕРА В АЛМАТЫ", "seconds": 2.77}
+}

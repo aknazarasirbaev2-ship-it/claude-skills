@@ -1,0 +1,13 @@
+{
+ "bpm": 100.143,
+ "audio": "brazil.mp3",
+ "audio_offset": 53.31,
+ "audio_af": "volume=-3dB,alimiter=limit=0.89:level=false",
+ "segments": [
+  {"type": "room", "img": "ph/41389839.jpg", "hook": 2, "blue": 3, "clay": 2, "real": 2},
+  {"type": "room", "img": "ph/40454341.jpg", "blue": 3, "clay": 1, "real": 2},
+  {"type": "room", "img": "ph/29303037.jpg", "blue": 3, "clay": 1, "real": 2},
+  {"type": "montage", "imgs": ["ph/13722861.jpg", "ph/22447800.jpg", "ph/30615188.jpg", "ph/9757618.jpg"], "beats": 1},
+  {"type": "tail", "img": "ph/29303037.jpg", "beats": 4}
+ ]
+}

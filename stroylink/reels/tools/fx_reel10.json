@@ -1,0 +1,105 @@
+{
+ "overlays": [
+  {
+   "start": 0.0,
+   "end": 0.9872000000000001,
+   "text": "ВСЕ ЭТАПЫ РЕМОНТА",
+   "style": "hook",
+   "position": "center",
+   "effect": "slam"
+  },
+  {
+   "start": 1.0172,
+   "end": 16.2452,
+   "text": "ЭТАПЫ РЕМОНТА ПО ПОРЯДКУ",
+   "style": "plain",
+   "position": "top",
+   "effect": "apple"
+  },
+  {
+   "start": 1.057,
+   "end": 2.513,
+   "text": "1 · ЗАМЕР И СМЕТА",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 2.583,
+   "end": 4.039,
+   "text": "2 · ДЕМОНТАЖ",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 4.109,
+   "end": 5.565,
+   "text": "3 · ПЕРЕГОРОДКИ",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 5.635,
+   "end": 7.09,
+   "text": "4 · ЭЛЕКТРИКА",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 7.16,
+   "end": 8.616,
+   "text": "5 · ШТУКАТУРКА",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 8.686,
+   "end": 10.142,
+   "text": "6 · ПЛИТКА",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 10.212,
+   "end": 11.668,
+   "text": "7 · ШПАКЛЁВКА",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 11.738,
+   "end": 13.194,
+   "text": "8 · ПОКРАСКА",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 13.264,
+   "end": 14.719,
+   "text": "9 · СВЕТ И РОЗЕТКИ",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 14.789,
+   "end": 16.245,
+   "text": "10 · МЕБЕЛЬ И ЗАЕЗД",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  }
+ ],
+ "end_card": {
+  "text": "НАПИШИ «ЭТАПЫ»",
+  "subtext": "ПРИШЛЁМ ПЛАН РЕМОНТА СО СРОКАМИ",
+  "seconds": 3.052
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "bpm": 116.009,
+ "clips": [
+  {
+   "file": "34236993.mp4",
+   "start": 1.0,
+   "dur": 2.0688,
+   "speed": 1.2
+  },
+  {
+   "file": "6474144.mp4",
+   "start": 3,
+   "dur": 2.0688,
+   "speed": 1.0
+  },
+  {
+   "file": "855672.mp4",
+   "start": 20,
+   "dur": 2.0688,
+   "speed": 1.2
+  },
+  {
+   "file": "6474250.mp4",
+   "start": 3,
+   "dur": 2.0688,
+   "speed": 1.0
+  },
+  {
+   "file": "6474186.mp4",
+   "start": 2,
+   "dur": 2.0688,
+   "speed": 1.2
+  },
+  {
+   "file": "12568633.mp4",
+   "start": 2.5,
+   "dur": 2.0688,
+   "speed": 1.0
+  },
+  {
+   "file": "6473925.mp4",
+   "start": 3,
+   "dur": 2.0688,
+   "speed": 1.2
+  },
+  {
+   "file": "32477168.mp4",
+   "start": 0.3,
+   "dur": 0.5172,
+   "speed": 1.4,
+   "flash_in": true
+  },
+  {
+   "file": "29532430.mp4",
+   "start": 0.3,
+   "dur": 0.5172,
+   "speed": 1.4
+  },
+  {
+   "file": "34292915.mp4",
+   "start": 0.3,
+   "dur": 0.5172,
+   "speed": 1.4
+  },
+  {
+   "file": "37252343.mp4",
+   "start": 0.3,
+   "dur": 0.5172,
+   "speed": 1.4
+  },
+  {
+   "file": "34237027.mp4",
+   "start": 0.5,
+   "dur": 0.5172,
+   "speed": 1.4
+  },
+  {
+   "file": "36507355.mp4",
+   "start": 1.0,
+   "dur": 0.5172,
+   "speed": 1.4
+  },
+  {
+   "file": "32477168.mp4",
+   "start": 3.0,
+   "dur": 0.5172,
+   "speed": 1.4
+  },
+  {
+   "file": "29532430.mp4",
+   "start": 2.3,
+   "dur": 0.5172,
+   "speed": 1.4
+  },
+  {
+   "file": "34292915.mp4",
+   "start": 3.0,
+   "dur": 0.5172,
+   "speed": 1.4
+  },
+  {
+   "file": "37252343.mp4",
+   "start": 4.0,
+   "dur": 0.5172,
+   "speed": 1.4
+  },
+  {
+   "file": "34236993.mp4",
+   "start": 4.0,
+   "dur": 3.1032,
+   "speed": 1.0
+  }
+ ],
+ "fx_plan": "fx_reel8.json",
+ "audio_file": "track.mp3",
+ "audio_offset": 2.1064,
+ "audio_af": "volume=-3dB,alimiter=limit=0.8:level=false"
+}
