@@ -17,6 +17,7 @@
 | `blueprint.py` | Фото → чертеж → саз → нақты бөлме, бит-синхрон, OpenCV | `python3 blueprint.py plan.json raw.mp4` (plan: `bpm, audio, audio_offset, audio_af, segments[room/montage/tail]`; `ph/` және mp3 жұмыс папкасында) |
 | `fxburn.py` | Анимациялы жазулар + соңғы CTA, Instagram-encode | `python3 fxburn.py raw.mp4 fx.json out.mp4` |
 | `textfx.py` | Эффекттер: pop, apple, slam, wipe, karaoke, rise, **stamp**; стильдер: hook, step, plain, accent, pill, **flag (қызыл), ok (жасыл)** | кітапхана |
+| `styles.py` | 7 стиль: real/warn/mosaic/slide/stack/strip/duo/dim/tail, бәрі битке дәл | `python3 styles.py spec.json raw.mp4` → сосын `fxburn.py` |
 | `calm.py` | Тыныш рилс: Ken Burns, еріту, жылы түс, жұмсақ CTA | `python3 calm.py spec.json out.mp4` |
 | `clips.py` | Видеоклиптерден бит-синхрон монтаж (Pexels клиптері) | `python3 clips.py spec.json out.mp4` |
 | `beat_grid.py` | Mp3-тің BPM, фаза, әр 4 битке энергия (дроп табу) | `python3 beat_grid.py track.mp3` |

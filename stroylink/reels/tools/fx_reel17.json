@@ -1,0 +1,53 @@
+{
+ "overlays": [
+  {
+   "start": 0.3,
+   "end": 8.3,
+   "text": "РЕМОНТ ПОД КЛЮЧ: 4 ЭТАПА",
+   "style": "plain",
+   "position": "top",
+   "effect": "apple"
+  },
+  {
+   "start": 1.0,
+   "end": 2.8,
+   "text": "1 · ЧЕРНОВАЯ",
+   "style": "step",
+   "position": "center",
+   "effect": "stamp",
+   "tilt": -3.5
+  },
+  {
+   "start": 2.85,
+   "end": 4.65,
+   "text": "2 · ЭЛЕКТРИКА И ВОДА",
+   "style": "step",
+   "position": "center",
+   "effect": "stamp",
+   "tilt": -3.5
+  },
+  {
+   "start": 4.7,
+   "end": 6.5,
+   "text": "3 · СТЕНЫ И ПОЛ",
+   "style": "step",
+   "position": "center",
+   "effect": "stamp",
+   "tilt": -3.5
+  },
+  {
+   "start": 6.55,
+   "end": 8.3,
+   "text": "4 · ЧИСТОВАЯ И СВЕТ",
+   "style": "step",
+   "position": "center",
+   "effect": "stamp",
+   "tilt": -3.5
+  }
+ ],
+ "end_card": {
+  "text": "НАПИШИ «ПОДБОР»",
+  "subtext": "ОДИН МАСТЕР НА ВЕСЬ РЕМОНТ — ПОДБЕРЁМ",
+  "seconds": 2.77
+ }
+}

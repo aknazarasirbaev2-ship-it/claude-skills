@@ -1,0 +1,24 @@
+{
+ "bpm": 173.38,
+ "audio": "t585585.mp3",
+ "audio_start": 58.4,
+ "fade_out": 0.6,
+ "segments": [
+  {
+   "kind": "real",
+   "beats": 4,
+   "img": "28456460.jpg"
+  },
+  {
+   "kind": "duo",
+   "beats": 24,
+   "step": 2,
+   "img": "28456460.jpg"
+  },
+  {
+   "kind": "tail",
+   "beats": 8,
+   "img": "28456460.jpg"
+  }
+ ]
+}

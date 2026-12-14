@@ -1,0 +1,49 @@
+{
+ "overlays": [
+  {
+   "start": 1.0,
+   "end": 2.8,
+   "text": "НЕ ИЩИ МАСТЕРА ЧАСАМИ",
+   "style": "accent",
+   "position": "center",
+   "effect": "slam"
+  },
+  {
+   "start": 2.9,
+   "end": 4.7,
+   "text": "МЫ ПОДБЕРЁМ ПРОВЕРЕННОГО",
+   "style": "accent",
+   "position": "center",
+   "effect": "slam"
+  },
+  {
+   "start": 4.8,
+   "end": 6.6,
+   "text": "ПОД ТВОЙ БЮДЖЕТ",
+   "style": "accent",
+   "position": "center",
+   "effect": "slam"
+  },
+  {
+   "start": 6.7,
+   "end": 8.5,
+   "text": "ДОГОВОР · СМЕТА · СРОКИ",
+   "style": "accent",
+   "position": "center",
+   "effect": "slam"
+  },
+  {
+   "start": 8.6,
+   "end": 10.0,
+   "text": "РЕМОНТ БЕЗ НЕРВОВ",
+   "style": "accent",
+   "position": "center",
+   "effect": "slam"
+  }
+ ],
+ "end_card": {
+  "text": "НАПИШИ «ПОДБОР»",
+  "subtext": "ПОДБЕРЁМ МАСТЕРА В АЛМАТЫ",
+  "seconds": 2.77
+ }
+}

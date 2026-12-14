@@ -1,0 +1,26 @@
+{
+ "overlays": [
+  {
+   "start": 0.3,
+   "end": 8.6,
+   "text": "ЧЕРНОВАЯ → ЧИСТОВАЯ",
+   "style": "plain",
+   "position": "top",
+   "effect": "apple"
+  },
+  {
+   "start": 0.95,
+   "end": 3.0,
+   "text": "ДО",
+   "style": "flag",
+   "position": "center",
+   "effect": "stamp",
+   "tilt": -3.5
+  }
+ ],
+ "end_card": {
+  "text": "НАПИШИ «ПОДБОР»",
+  "subtext": "ПОДБЕРЁМ МАСТЕРА, КОТОРЫЙ СДЕЛАЕТ ТАК ЖЕ",
+  "seconds": 2.36
+ }
+}

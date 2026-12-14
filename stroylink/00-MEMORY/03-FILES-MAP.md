@@ -8,11 +8,11 @@ stroylink/
   00-MEMORY/                             ← ОСЫ папка (есте сақтау)
   site/                                  ← статикалық сайт: RU `/`, KK `/kk/`; README.md ішінде жариялау қадамдары
   reels/
-    reel1..reel15_ru.mp4 (+reel1_kk)     ← дайын рилстар
+    reel1..reel22_ru.mp4 (+reel1_kk)     ← дайын рилстар
     01-viral-reels-analysis.md           ← ниша үшін вирал рилс талдауы
     02…14-*.md                           ← әр рилс: сипаттама, хэштег, бекітілген комментарий, құрам
     tools/                               ← рилс жасау құралдары (04-ті қара)
-      clips.py, slideshow.py, overlay.py, fxburn.py, textfx.py, blueprint.py, calm.py, beat_grid.py
+      clips.py, slideshow.py, overlay.py, fxburn.py, textfx.py, blueprint.py, calm.py, styles.py, beat_grid.py, gen_reels16_22.py
       plan_reel*.json / spec_reel*.json / fx_reel*.json  ← әр рилстің жоспары
       fonts/ (Montserrat-900, Italic-900, Manrope-500/800, Inter)
   instagram/

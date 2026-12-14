@@ -1,0 +1,23 @@
+{
+ "bpm": 130.03,
+ "audio": "t594269.mp3",
+ "audio_start": 16.64,
+ "fade_out": 0.6,
+ "segments": [
+  {
+   "kind": "real",
+   "beats": 2,
+   "img": "20418771.jpg"
+  },
+  {
+   "kind": "dim",
+   "beats": 20,
+   "img": "20418771.jpg"
+  },
+  {
+   "kind": "tail",
+   "beats": 6,
+   "img": "20418771.jpg"
+  }
+ ]
+}

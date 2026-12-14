@@ -1,0 +1,17 @@
+{
+ "overlays": [
+  {
+   "start": 0.3,
+   "end": 8.2,
+   "text": "ИДЕИ ДЛЯ ТВОЕГО ИНТЕРЬЕРА",
+   "style": "plain",
+   "position": "top",
+   "effect": "apple"
+  }
+ ],
+ "end_card": {
+  "text": "НАПИШИ «ПОДБОР»",
+  "subtext": "ПОКАЖИ СВОЮ ИДЕЮ — ПОДБЕРЁМ МАСТЕРА",
+  "seconds": 3.11
+ }
+}

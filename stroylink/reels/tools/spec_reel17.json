@@ -1,0 +1,24 @@
+{
+ "bpm": 130.03,
+ "audio": "t577761.mp3",
+ "audio_start": 14.79,
+ "fade_out": 0.6,
+ "segments": [
+  {
+   "kind": "real",
+   "beats": 2,
+   "img": "34496715.jpg"
+  },
+  {
+   "kind": "mosaic",
+   "beats": 20,
+   "build": 16,
+   "img": "34496715.jpg"
+  },
+  {
+   "kind": "tail",
+   "beats": 6,
+   "img": "34496715.jpg"
+  }
+ ]
+}

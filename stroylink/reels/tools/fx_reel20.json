@@ -1,0 +1,57 @@
+{
+ "overlays": [
+  {
+   "start": 0.3,
+   "end": 10.7,
+   "text": "ВЫБЕРИ СВОЙ СТИЛЬ",
+   "style": "plain",
+   "position": "top",
+   "effect": "apple"
+  },
+  {
+   "start": 1.0,
+   "end": 2.9,
+   "text": "МИНИМАЛИЗМ",
+   "style": "accent",
+   "position": "center",
+   "effect": "slam"
+  },
+  {
+   "start": 3.0,
+   "end": 4.9,
+   "text": "КЛАССИКА",
+   "style": "accent",
+   "position": "center",
+   "effect": "slam"
+  },
+  {
+   "start": 5.0,
+   "end": 6.9,
+   "text": "ЛОФТ",
+   "style": "accent",
+   "position": "center",
+   "effect": "slam"
+  },
+  {
+   "start": 7.0,
+   "end": 8.9,
+   "text": "СКАНДИ",
+   "style": "accent",
+   "position": "center",
+   "effect": "slam"
+  },
+  {
+   "start": 9.0,
+   "end": 10.7,
+   "text": "ЯПОНСКИЙ",
+   "style": "accent",
+   "position": "center",
+   "effect": "slam"
+  }
+ ],
+ "end_card": {
+  "text": "НАПИШИ «ПОДБОР»",
+  "subtext": "ПОДБЕРЁМ МАСТЕРА ПОД ТВОЙ СТИЛЬ",
+  "seconds": 2.97
+ }
+}
