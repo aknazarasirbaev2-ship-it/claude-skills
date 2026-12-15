@@ -1,0 +1,121 @@
+{
+ "overlays": [
+  {
+   "start": 0.0,
+   "end": 2.02,
+   "text": "3 ФРАЗЫ МАСТЕРА, ПОСЛЕ КОТОРЫХ НАДО БЕЖАТЬ",
+   "style": "hook",
+   "position": "center",
+   "effect": "slam"
+  },
+  {
+   "start": 2.0999999999999996,
+   "end": 4.1,
+   "text": "ФРАЗА №1",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 2.0999999999999996,
+   "end": 4.1,
+   "text": "«ДОГОВОР НЕ НУЖЕН, МЫ ЖЕ СВОИ ЛЮДИ»",
+   "style": "hook",
+   "position": "bottom",
+   "effect": "slam"
+  },
+  {
+   "start": 4.17,
+   "end": 6.17,
+   "text": "КАК НАДО",
+   "style": "pill",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 4.17,
+   "end": 6.17,
+   "text": "ДОГОВОР СО СРОКАМИ И ГАРАНТИЕЙ — ДО НАЧАЛА РАБОТ",
+   "style": "step",
+   "position": "bottom",
+   "effect": "rise"
+  },
+  {
+   "start": 6.24,
+   "end": 8.24,
+   "text": "ФРАЗА №2",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 6.24,
+   "end": 8.24,
+   "text": "«ДАВАЙТЕ 100% ПРЕДОПЛАТУ НА МАТЕРИАЛЫ»",
+   "style": "hook",
+   "position": "bottom",
+   "effect": "slam"
+  },
+  {
+   "start": 8.309999999999999,
+   "end": 10.3,
+   "text": "КАК НАДО",
+   "style": "pill",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 8.309999999999999,
+   "end": 10.3,
+   "text": "ПЛАТИТЕ ПО ЭТАПАМ: СДЕЛАЛИ → ПРИНЯЛИ → ОПЛАТИЛИ",
+   "style": "step",
+   "position": "bottom",
+   "effect": "rise"
+  },
+  {
+   "start": 10.37,
+   "end": 12.370000000000001,
+   "text": "ФРАЗА №3",
+   "style": "accent",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 10.37,
+   "end": 12.370000000000001,
+   "text": "«СМЕТУ ПОТОМ ПОСЧИТАЕМ, ПО ХОДУ»",
+   "style": "hook",
+   "position": "bottom",
+   "effect": "slam"
+  },
+  {
+   "start": 12.44,
+   "end": 14.440000000000001,
+   "text": "КАК НАДО",
+   "style": "pill",
+   "position": "center",
+   "effect": "wipe"
+  },
+  {
+   "start": 12.44,
+   "end": 14.440000000000001,
+   "text": "ТОЧНАЯ СМЕТА — ДО СТАРТА, С ПОДПИСЬЮ",
+   "style": "step",
+   "position": "bottom",
+   "effect": "rise"
+  },
+  {
+   "start": 14.51,
+   "end": 19.599999999999998,
+   "text": "А С ПРОВЕРЕННОЙ КОМПАНИЕЙ — ВОТ ТАК",
+   "style": "plain",
+   "position": "top",
+   "effect": "apple"
+  }
+ ],
+ "end_card": {
+  "text": "ПРОВЕРИМ КОМПАНИЮ ЗА ВАС",
+  "subtext": "НАПИШИТЕ «ВОПРОСЫ» В DIRECT — ПРИШЛЁМ 7 ВОПРОСОВ ПОДРЯДЧИКУ",
+  "seconds": 3.0
+ }
+}

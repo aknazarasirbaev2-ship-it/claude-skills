@@ -1,0 +1,9 @@
+{"bpm": 129.98, "audio": "aura.mp3", "audio_offset": 2.86,
+ "audio_af": "volume=-5.3dB,alimiter=limit=0.89:level=false",
+ "segments": [
+  {"type": "room", "img": "ph/29303037.jpg", "hook": 2, "blue": 4, "clay": 4, "real": 4},
+  {"type": "room", "img": "ph/41389839.jpg", "blue": 3, "clay": 3, "real": 4},
+  {"type": "room", "img": "ph/40454341.jpg", "blue": 2, "clay": 2, "real": 4},
+  {"type": "montage", "imgs": ["ph/22447800.jpg", "ph/13722861.jpg", "ph/38310837.jpg", "ph/9757618.jpg", "ph/29303037.jpg", "ph/41389839.jpg", "ph/33685861.jpg", "ph/40454341.jpg"], "beats": 1},
+  {"type": "tail", "img": "ph/22447800.jpg", "beats": 8}
+ ]}

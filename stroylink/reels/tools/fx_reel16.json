@@ -1,0 +1,44 @@
+{
+ "overlays": [
+  {
+   "start": 0.3,
+   "end": 9.2,
+   "text": "3 ОШИБКИ, КОТОРЫЕ СЪЕДАЮТ БЮДЖЕТ",
+   "style": "plain",
+   "position": "top",
+   "effect": "apple"
+  },
+  {
+   "start": 1.0,
+   "end": 3.6,
+   "text": "1 · ДЕШЁВЫЙ ЧЕРНОВОЙ МАТЕРИАЛ",
+   "style": "flag",
+   "position": "center",
+   "effect": "stamp",
+   "tilt": -3.5
+  },
+  {
+   "start": 3.75,
+   "end": 6.35,
+   "text": "2 · РЕМОНТ БЕЗ ДОГОВОРА",
+   "style": "flag",
+   "position": "center",
+   "effect": "stamp",
+   "tilt": -3.5
+  },
+  {
+   "start": 6.5,
+   "end": 9.1,
+   "text": "3 · ОПЛАТА 100% ВПЕРЁД",
+   "style": "flag",
+   "position": "center",
+   "effect": "stamp",
+   "tilt": -3.5
+  }
+ ],
+ "end_card": {
+  "text": "НАПИШИ «ПОДБОР»",
+  "subtext": "ПОДБЕРЁМ ПРОВЕРЕННОГО МАСТЕРА В АЛМАТЫ",
+  "seconds": 2.77
+ }
+}

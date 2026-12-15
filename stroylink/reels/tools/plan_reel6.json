@@ -1,0 +1,57 @@
+{
+ "overlays": [
+  {
+   "start": 0.05,
+   "end": 1.42,
+   "text": "НЕ ВЕРИТСЯ, ЧТО ЭТО ТА ЖЕ КУХНЯ",
+   "position": "center",
+   "style": "hook",
+   "fade": 0.12
+  },
+  {
+   "start": 1.51,
+   "end": 2.4,
+   "text": "ДЕМОНТАЖ",
+   "position": "bottom",
+   "style": "step",
+   "fade": 0.08
+  },
+  {
+   "start": 2.5,
+   "end": 3.38,
+   "text": "ПРОЁМЫ",
+   "position": "bottom",
+   "style": "step",
+   "fade": 0.08
+  },
+  {
+   "start": 3.48,
+   "end": 4.36,
+   "text": "ШТУКАТУРКА",
+   "position": "bottom",
+   "style": "step",
+   "fade": 0.08
+  },
+  {
+   "start": 4.46,
+   "end": 5.3500000000000005,
+   "text": "ШЛИФОВКА",
+   "position": "bottom",
+   "style": "step",
+   "fade": 0.08
+  },
+  {
+   "start": 5.45,
+   "end": 6.82,
+   "text": "ПОКРАСКА",
+   "position": "bottom",
+   "style": "step",
+   "fade": 0.08
+  }
+ ],
+ "end_card": {
+  "text": "ХОТИТЕ ТАКУЮ ЖЕ КУХНЮ?",
+  "subtext": "НАПИШИТЕ «КУХНЯ» В DIRECT",
+  "seconds": 2.2
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "overlays": [
+  {
+   "start": 0.05,
+   "end": 1.99,
+   "text": "САНУЗЕЛ: ОТ ПЛИТКИ ДО РЕЗУЛЬТАТА",
+   "position": "center",
+   "style": "hook",
+   "fade": 0.15
+  },
+  {
+   "start": 2.12,
+   "end": 2.98,
+   "text": "РАСТВОР",
+   "position": "bottom",
+   "style": "step",
+   "fade": 0.1
+  },
+  {
+   "start": 3.12,
+   "end": 4.0,
+   "text": "РЕЗКА ПЛИТКИ",
+   "position": "bottom",
+   "style": "step",
+   "fade": 0.1
+  },
+  {
+   "start": 4.14,
+   "end": 5.03,
+   "text": "КЛЕЙ",
+   "position": "bottom",
+   "style": "step",
+   "fade": 0.1
+  },
+  {
+   "start": 5.17,
+   "end": 6.05,
+   "text": "УКЛАДКА",
+   "position": "bottom",
+   "style": "step",
+   "fade": 0.1
+  },
+  {
+   "start": 6.19,
+   "end": 7.07,
+   "text": "ВЫРАВНИВАНИЕ",
+   "position": "bottom",
+   "style": "step",
+   "fade": 0.1
+  }
+ ]
+}

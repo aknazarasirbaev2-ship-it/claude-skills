@@ -1,0 +1,32 @@
+{
+ "bpm": 121.38,
+ "audio": "t505181.mp3",
+ "audio_start": 65.34,
+ "fade_out": 0.6,
+ "segments": [
+  {
+   "kind": "real",
+   "beats": 2,
+   "img": "20418771.jpg"
+  },
+  {
+   "kind": "strip",
+   "beats": 20,
+   "imgs": [
+    "20418771.jpg",
+    "30699851.jpg",
+    "33685860.jpg",
+    "34496715.jpg",
+    "6957083.jpg",
+    "7166645.jpg",
+    "8146330.jpg",
+    "36099777.jpg"
+   ]
+  },
+  {
+   "kind": "tail",
+   "beats": 6,
+   "img": "33685860.jpg"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "bpm": 152.35,
+ "audio": "t588464.mp3",
+ "audio_start": 12.72,
+ "fade_out": 0.6,
+ "segments": [
+  {
+   "kind": "real",
+   "beats": 2,
+   "img": "31488380.jpg"
+  },
+  {
+   "kind": "slide",
+   "beats": 20,
+   "img": "31488380.jpg"
+  },
+  {
+   "kind": "tail",
+   "beats": 6,
+   "img": "31488380.jpg"
+  }
+ ]
+}

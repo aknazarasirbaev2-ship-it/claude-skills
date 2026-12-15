@@ -1,0 +1,134 @@
+{
+ "bpm": 117.45,
+ "clips": [
+  {
+   "file": "34236997.mp4",
+   "start": 4.3,
+   "dur": 1.0217,
+   "speed": 1
+  },
+  {
+   "file": "6694013.mp4",
+   "start": 2,
+   "dur": 1.0217,
+   "speed": 1
+  },
+  {
+   "file": "24906851.mp4",
+   "start": 6,
+   "dur": 0.9985,
+   "speed": 1.6,
+   "x": 0.45
+  },
+  {
+   "file": "24906853.mp4",
+   "start": 5,
+   "dur": 1.0217,
+   "speed": 1.6,
+   "x": 0.5
+  },
+  {
+   "file": "24906852.mp4",
+   "start": 8,
+   "dur": 1.0217,
+   "speed": 1.6,
+   "x": 0.55
+  },
+  {
+   "file": "4729560.mp4",
+   "start": 6,
+   "dur": 1.0217,
+   "speed": 1.6,
+   "x": 0.6
+  },
+  {
+   "file": "40774875.mp4",
+   "start": 3,
+   "dur": 1.0217,
+   "speed": 1.6,
+   "x": 0.5
+  },
+  {
+   "file": "40187004.mp4",
+   "start": 0.4,
+   "dur": 0.4876,
+   "speed": 1,
+   "flash_in": true
+  },
+  {
+   "file": "6693847.mp4",
+   "start": 2,
+   "dur": 0.5108,
+   "speed": 1
+  },
+  {
+   "file": "40187011.mp4",
+   "start": 0.5,
+   "dur": 0.5108,
+   "speed": 1
+  },
+  {
+   "file": "34236997.mp4",
+   "start": 3.0,
+   "dur": 0.5108,
+   "speed": 1
+  },
+  {
+   "file": "36778246.mp4",
+   "start": 1,
+   "dur": 0.5108,
+   "speed": 1
+  },
+  {
+   "file": "6694013.mp4",
+   "start": 15,
+   "dur": 0.5108,
+   "speed": 1
+  },
+  {
+   "file": "40187004.mp4",
+   "start": 4.3,
+   "dur": 0.5108,
+   "speed": 1
+  },
+  {
+   "file": "29532407.mp4",
+   "start": 0.8,
+   "dur": 0.5108,
+   "speed": 1
+  },
+  {
+   "file": "6845752.mp4",
+   "start": 3,
+   "dur": 0.5108,
+   "speed": 1
+  },
+  {
+   "file": "40187011.mp4",
+   "start": 3.0,
+   "dur": 0.4876,
+   "speed": 1
+  },
+  {
+   "file": "6693847.mp4",
+   "start": 10,
+   "dur": 0.5108,
+   "speed": 1
+  },
+  {
+   "file": "36778246.mp4",
+   "start": 6,
+   "dur": 0.5108,
+   "speed": 1
+  },
+  {
+   "file": "40187004.mp4",
+   "start": 5.6,
+   "dur": 1.5325,
+   "speed": 1
+  }
+ ],
+ "plan": "plan_reel5b.json",
+ "audio_file": "interior.mp3",
+ "audio_offset": 8.7075
+}

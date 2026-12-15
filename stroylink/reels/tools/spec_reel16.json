@@ -1,0 +1,43 @@
+{
+ "bpm": 130.03,
+ "audio": "t571897.mp3",
+ "audio_start": 44.33,
+ "fade_out": 0.6,
+ "segments": [
+  {
+   "kind": "real",
+   "beats": 2,
+   "img": "33685860.jpg"
+  },
+  {
+   "kind": "warn",
+   "beats": 6,
+   "img": "6957081.jpg"
+  },
+  {
+   "kind": "warn",
+   "beats": 6,
+   "img": "6903157.jpg"
+  },
+  {
+   "kind": "warn",
+   "beats": 6,
+   "img": "8135492.jpg"
+  },
+  {
+   "kind": "real",
+   "beats": 4,
+   "imgs": [
+    "30699851.jpg",
+    "34496715.jpg",
+    "31488380.jpg",
+    "33685860.jpg"
+   ]
+  },
+  {
+   "kind": "tail",
+   "beats": 6,
+   "img": "33685860.jpg"
+  }
+ ]
+}

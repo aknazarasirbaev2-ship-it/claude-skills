@@ -1,0 +1,139 @@
+{
+ "overlays": [
+  {
+   "start": 0.0,
+   "end": 11.69,
+   "text": "РЕМОНТ: ОЖИДАНИЕ VS РЕАЛЬНОСТЬ",
+   "position": "top",
+   "style": "plain",
+   "effect": "apple"
+  },
+  {
+   "start": 0.0,
+   "end": 1.92,
+   "text": "ОЖИДАНИЕ",
+   "position": "center",
+   "style": "pill",
+   "effect": "wipe"
+  },
+  {
+   "start": 0.0,
+   "end": 1.92,
+   "text": "РЕМОНТ ЗА 2 МЕСЯЦА",
+   "position": "bottom",
+   "style": "hook",
+   "effect": "slam"
+  },
+  {
+   "start": 1.99,
+   "end": 3.87,
+   "text": "РЕАЛЬНОСТЬ",
+   "position": "center",
+   "style": "accent",
+   "effect": "wipe"
+  },
+  {
+   "start": 1.99,
+   "end": 3.87,
+   "text": "ПРОШЛО 7 МЕСЯЦЕВ…",
+   "position": "bottom",
+   "style": "hook",
+   "effect": "slam"
+  },
+  {
+   "start": 3.94,
+   "end": 5.83,
+   "text": "ОЖИДАНИЕ",
+   "position": "center",
+   "style": "pill",
+   "effect": "wipe"
+  },
+  {
+   "start": 3.94,
+   "end": 5.83,
+   "text": "СМЕТА — КАК ДОГОВОРИЛИСЬ",
+   "position": "bottom",
+   "style": "hook",
+   "effect": "slam"
+  },
+  {
+   "start": 5.9,
+   "end": 7.78,
+   "text": "РЕАЛЬНОСТЬ",
+   "position": "center",
+   "style": "accent",
+   "effect": "wipe"
+  },
+  {
+   "start": 5.9,
+   "end": 7.78,
+   "text": "«НУЖНО ЕЩЁ ДОПЛАТИТЬ»",
+   "position": "bottom",
+   "style": "hook",
+   "effect": "slam"
+  },
+  {
+   "start": 7.8500000000000005,
+   "end": 9.74,
+   "text": "ОЖИДАНИЕ",
+   "position": "center",
+   "style": "pill",
+   "effect": "wipe"
+  },
+  {
+   "start": 7.8500000000000005,
+   "end": 9.74,
+   "text": "МАСТЕРА СДЕЛАЮТ ВСЁ САМИ",
+   "position": "bottom",
+   "style": "hook",
+   "effect": "slam"
+  },
+  {
+   "start": 9.809999999999999,
+   "end": 11.700000000000001,
+   "text": "РЕАЛЬНОСТЬ",
+   "position": "center",
+   "style": "accent",
+   "effect": "wipe"
+  },
+  {
+   "start": 9.809999999999999,
+   "end": 11.700000000000001,
+   "text": "КРАСИМ САМИ",
+   "position": "bottom",
+   "style": "hook",
+   "effect": "slam"
+  },
+  {
+   "start": 11.77,
+   "end": 15.6,
+   "text": "ЧТОБЫ БЫЛО КАК В ОЖИДАНИИ:",
+   "position": "top",
+   "style": "plain",
+   "effect": "apple"
+  },
+  {
+   "start": 11.77,
+   "end": 13.65,
+   "text": "СРОКИ И СМЕТА — В ДОГОВОРЕ",
+   "position": "bottom",
+   "style": "hook",
+   "effect": "karaoke",
+   "word_step": 0.32
+  },
+  {
+   "start": 13.719999999999999,
+   "end": 15.6,
+   "text": "ОПЛАТА ПО ЭТАПАМ, КОМПАНИЯ ПРОВЕРЕНА",
+   "position": "bottom",
+   "style": "hook",
+   "effect": "karaoke",
+   "word_step": 0.32
+  }
+ ],
+ "end_card": {
+  "text": "ХОТИТЕ РЕМОНТ БЕЗ СЮРПРИЗОВ?",
+  "subtext": "НАПИШИТЕ «РЕМОНТ» В DIRECT — ПОДБЕРЁМ КОМПАНИЮ БЕСПЛАТНО",
+  "seconds": 2.9
+ }
+}
